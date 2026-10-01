@@ -19,3 +19,11 @@ window.addEventListener("DOMContentLoaded", function () {
     topicSelect.value = savedTopic;
   }
 });
+
+<button id="clear-btn" type="button">Clear Saved Data</button>
+document.getElementById("clear-btn").addEventListener("click", function () {
+  localStorage.removeItem("visitorName");
+  localStorage.removeItem("visitorTopic");
+  form.reset();
+  alert("Saved data cleared.");
+});
