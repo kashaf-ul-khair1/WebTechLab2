@@ -1,0 +1,1 @@
+In the lab2 i create a basic html page with the used of semantic html tags also i learned how to add videos, images and link add in a webspage also i learned how to connect javascript with html also how to store and restore data in a local storage. In this lab i used github desktop to manage my webpage.
